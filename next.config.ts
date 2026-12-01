@@ -23,7 +23,7 @@ const nextConfig: NextConfig = {
     formats: ['image/webp'],
     deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048],
     imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
-    minimumCacheTTL: 60,
+    minimumCacheTTL: 2678400, // 31 gün: optimize edilen görseller her dakika yeniden üretilmesin
   },
   // Ana domain karaoglumuhendislik.com.tr — www trafiğini 301 ile buraya topla
   async redirects() {

@@ -9,7 +9,7 @@ import { useTranslation } from "react-i18next";
 // Hero Slider Data Keys
 const heroSlidesKeys = [
     {
-        image: "/tusba-kaymakamligi.svg",
+        image: "/tusba-kaymakamligi.jpg",
         titleKey: "home.hero.h1",
         subtitleKey: "home.hero.desc",
     },
