@@ -43,21 +43,14 @@ export default function HomeSlider({ featuredProjects = [] }: HomeSliderProps) {
         subtitle: t(slide.subtitleKey, { defaultValue: slide.subtitleKey })
     }));
 
-    const [slides, setSlides] = useState(translatedSlides);
-
-    // Update slides when translation changes or fetched projects arrive
-    useEffect(() => {
-        if (featuredProjects.length > 0) {
-            const dynamicSlides = featuredProjects.map((project, index) => ({
-                image: project.image,
-                title: translatedSlides[index]?.title || project.title,
-                subtitle: translatedSlides[index]?.subtitle || project.subtitle,
-            }));
-            setSlides(dynamicSlides);
-        } else {
-            setSlides(translatedSlides);
-        }
-    }, [featuredProjects, t]);
+    // Öne çıkan proje görselleri varsa onları, yoksa varsayılan slaytları kullan
+    const slides = featuredProjects.length > 0
+        ? featuredProjects.map((project, index) => ({
+            image: project.image,
+            title: translatedSlides[index]?.title || project.title,
+            subtitle: translatedSlides[index]?.subtitle || project.subtitle,
+        }))
+        : translatedSlides;
 
     // Auto-slide
     useEffect(() => {
