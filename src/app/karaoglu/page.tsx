@@ -18,6 +18,10 @@ const faqs = [
         a: "Bugüne kadar 64'ten fazla proje tamamladık. Bunlar arasında Van Bedesten Çarşısı ve Çevre Düzenlemesi (Van YİKOB), Çatak 89 Adet Konut ve Altyapı (Çevre ve Şehircilik Bakanlığı / TOKİ) ve İpekyolu Sahil Bandı 1. Etap (İpekyolu Belediyesi) yer alır.",
     },
     {
+        q: "Karaoğlu Universal Mühendislik, aynı adı taşıyan diğer Karaoğlu firmalarıyla bağlantılı mı?",
+        a: "Hayır. Karaoğlu Universal Mühendislik Ltd. Şti., Antalya merkezli ve Ankara şubeli bağımsız bir kamu taahhüt firmasıdır. İstanbul'da faaliyet gösteren Karaoğlu Mühendislik ya da benzer adlı peyzaj, mimarlık ve inşaat firmalarıyla ortaklık veya şirket bağı yoktur. Resmî sitemiz yalnızca karaoglumuhendislik.com.tr adresidir.",
+    },
+    {
         q: "Karaoğlu Mühendislik'e nasıl ulaşırım?",
         a: "0532 673 65 56 numaralı telefondan, karaogluuniversal@gmail.com adresinden veya sitemizdeki iletişim formundan bize ulaşabilirsiniz.",
     },

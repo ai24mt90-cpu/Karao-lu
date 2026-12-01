@@ -20,7 +20,7 @@ export async function GET() {
 
     const body = `# Karaoğlu Universal Mühendislik
 
-> Karaoğlu Universal Mühendislik Ltd. Şti., 2014'ten bu yana kamu kurumları için bina, konut, altyapı ve çevre düzenleme işleri yapan, Antalya merkezli ve Ankara şubeli bir mühendislik ve taahhüt (müteahhitlik) firmasıdır.
+> Karaoğlu Universal Mühendislik Ltd. Şti. (aynı adlı İstanbul veya Ankara firmalarıyla bağlantısı yoktur), 2014'ten bu yana kamu kurumları için bina, konut, altyapı ve çevre düzenleme işleri yapan, Antalya merkezli ve Ankara şubeli bir mühendislik ve taahhüt (müteahhitlik) firmasıdır.
 
 Firma, 4734 sayılı Kamu İhale Kanunu kapsamında valilik, belediye, jandarma, emniyet, Milli Eğitim, sağlık ve TOKİ gibi kurumların yapım işlerini üstlenir. Projelerin önemli bir kısmı Doğu Anadolu'da (Van, Hakkari, Siirt) ve Hatay'dadır.
 
