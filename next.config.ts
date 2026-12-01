@@ -21,6 +21,7 @@ const nextConfig: NextConfig = {
       },
     ],
     formats: ['image/webp'],
+    qualities: [50, 75], // tam ekran üst görsellerin üstünde koyu katman var; 50 yeterli
     deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048],
     imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
     minimumCacheTTL: 2678400, // 31 gün: optimize edilen görseller her dakika yeniden üretilmesin

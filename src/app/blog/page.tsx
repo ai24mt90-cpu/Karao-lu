@@ -43,7 +43,10 @@ export default function BlogPage() {
             {/* Hero Banner */}
             <section className="relative h-[400px]">
                 <Image
-                    src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&q=80&w=2000"
+                    src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&q=80&w=1920"
+                    quality={50}
+                    sizes="100vw"
+                    priority
                     alt="Blog"
                     fill
                     className="object-cover"

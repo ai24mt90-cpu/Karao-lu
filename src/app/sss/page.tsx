@@ -55,7 +55,10 @@ export default function FAQPage() {
             {/* Hero Banner */}
             <section className="relative h-[400px]">
                 <Image
-                    src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=2000"
+                    src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=1920"
+                    quality={50}
+                    sizes="100vw"
+                    priority
                     alt="SSS"
                     fill
                     className="object-cover"

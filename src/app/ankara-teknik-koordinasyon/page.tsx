@@ -15,7 +15,10 @@ export default function AnkaraPage() {
             {/* Hero Banner - Corporate & Minimal */}
             <section className="relative h-[400px]">
                 <Image
-                    src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=2000"
+                    src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=1920"
+                    quality={50}
+                    sizes="100vw"
+                    priority
                     alt="Karaoğlu Mühendislik Ankara"
                     fill
                     className="object-cover"

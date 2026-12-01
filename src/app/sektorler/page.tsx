@@ -73,7 +73,10 @@ export default function SectorsPage() {
             {/* Hero Banner */}
             <section className="relative h-[400px]">
                 <Image
-                    src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&q=80&w=2000"
+                    src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&q=80&w=1920"
+                    quality={50}
+                    sizes="100vw"
+                    priority
                     alt={t("sectorsPage.heroTitle")}
                     fill
                     className="object-cover"

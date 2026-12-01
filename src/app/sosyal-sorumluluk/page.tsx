@@ -36,7 +36,10 @@ export default function SocialResponsibilityPage() {
             {/* Hero Banner */}
             <section className="relative h-[400px]">
                 <Image
-                    src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&q=80&w=2000"
+                    src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&q=80&w=1920"
+                    quality={50}
+                    sizes="100vw"
+                    priority
                     alt="Sosyal Sorumluluk"
                     fill
                     className="object-cover"

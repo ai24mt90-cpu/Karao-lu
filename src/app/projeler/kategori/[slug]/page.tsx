@@ -107,7 +107,9 @@ export default async function ProjectsPage({ params }: { params: Promise<{ slug:
             {/* Hero Section */}
             <section className="relative h-[350px]">
                 <Image
-                    src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&q=80&w=2000"
+                    src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&q=80&w=1920"
+                    quality={50}
+                    sizes="100vw"
                     alt="Projeler"
                     fill
                     className="object-cover"

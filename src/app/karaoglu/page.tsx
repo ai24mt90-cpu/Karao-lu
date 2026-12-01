@@ -66,8 +66,10 @@ export default function KaraogluBrandPage() {
 
             <section className="relative h-[400px] flex items-center justify-center">
                 <Image
-                    src="https://images.unsplash.com/photo-1541888086925-920a0bba0ec9?auto=format&fit=crop&q=80&w=2000"
-                    alt="Karaoğlu Universal Mühendislik şantiye"
+                    src="/tusba-kaymakamligi.jpg"
+                    quality={50}
+                    sizes="100vw"
+                    alt="Karaoğlu Universal Mühendislik – Tuşba Kaymakamlığı binası projesi"
                     fill
                     priority
                     className="object-cover"
