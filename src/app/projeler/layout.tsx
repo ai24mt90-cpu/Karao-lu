@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 
 export const metadata: Metadata = {
-    title: 'Tamamlanan Kamu Projeleri ve Referanslar | Karaoğlu Mühendislik',
+    title: 'Tamamlanan Kamu Projeleri ve Referanslar | Karaoğlu Universal',
     description: 'Türkiye genelinde tamamladığımız hastane, okul, altyapı ve konut projeleri. 4734 sayılı kanun kapsamında teslim edilen iş bitirmelerimiz.',
 };
 

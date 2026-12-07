@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "./" },
   title: {
     default: "Karaoğlu | Karaoğlu Universal Mühendislik Ltd. Şti.",
-    template: "%s | Karaoğlu Universal Mühendislik",
+    template: "%s | Karaoğlu Universal",
   },
   description: "Karaoğlu Universal Mühendislik Ltd. Şti. Antalya merkezli, Ankara şubeli; Türkiye genelinde kamu altyapı ve mühendislik projeleri geliştiren bir firmadır.",
   keywords: [
@@ -105,7 +105,7 @@ const jsonLd = {
   url: siteUrl,
   industry: "Engineering",
   areaServed: "Turkey",
-  logo: `${siteUrl}/logo.png`,
+  logo: `${siteUrl}/brand-icon-large.png`,
   sameAs: [
     "https://www.linkedin.com/company/145487770/",
     "https://www.instagram.com/karaogluuniversalmuhendislik/",

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
-import { getProject, toDescription } from "@/lib/content";
+import { getProject, projectMetaTitle, toDescription, toTitleCaseTr } from "@/lib/content";
 import ProjectDetailView from "./ProjectDetailView";
 
 export const dynamic = "force-dynamic";
@@ -17,16 +17,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const cover = images.find((img) => img.is_cover)?.image_url || images[0]?.image_url;
     const description =
         toDescription(project.content) ||
-        [project.title, project.location, project.year, project.category].filter(Boolean).join(" · ");
+        toDescription(
+            `${toTitleCaseTr(project.title)}: ${project.client ? `${toTitleCaseTr(project.client)} için ` : ""}${project.year} yılında yürütülen ${project.category ? `${project.category.toLocaleLowerCase("tr-TR")} ` : ""}projesi. Karaoğlu Universal Mühendislik referansı.`
+        );
 
     return {
         // projeler/layout.tsx başlık şablonunu sıfırladığı için site adını burada ekle
-        title: `${project.title}${project.location ? ` – ${project.location}` : ""} | Karaoğlu Universal Mühendislik`,
+        title: projectMetaTitle(project.title, project.location),
         description,
         alternates: { canonical: path },
         openGraph: {
             url: path,
-            title: project.title,
+            title: toTitleCaseTr(project.title),
             description,
             images: cover ? [{ url: cover, alt: project.title }] : undefined,
         },

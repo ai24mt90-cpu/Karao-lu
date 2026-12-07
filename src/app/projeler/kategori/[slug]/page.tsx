@@ -33,7 +33,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     const title = titleMap[slug] || "Projeler";
 
     return {
-        title: `${title} | Karaoğlu Mühendislik`,
+        title: `${title} | Karaoğlu Universal`,
         description: `Antalya merkezli firmamızın Türkiye genelindeki ${title.toLowerCase()}. Hastane, okul, TOKİ ve altyapı iş bitirmelerimiz.`,
     };
 }
